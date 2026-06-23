@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevCoffe | Contatos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>
+
+            DevCoffe!
+
+        </h1>
+
+        <ul>
+            <li> <a href="index.html"> Início</a> </li>
+            <li><a href="Cardapio.html">Cardápio</a></li>
+            <li><a href="Contato.html">Contato</a></li>
+            <li> <a href="Sobre.html">Sobre nós</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <form action="" method="post">
+
+            <fieldset>
+
+                <legend>Solicitar Reserva</legend>
+
+                <div class="Form-Grid">
+                    <label for="name-completo">Nome Completo</label>
+                    <input type="text" name="Nome" id="Nome-completo" placeholder="Nome Completo" required>
+                </div>
+
+                <div class="Form-Grid">
+                    <label for="Email">Email:</label>
+                    <input type="text" name="Email" id="Email" placeholder="Email@Email.com" required>
+                </div>
+
+                <div class="Form-Grid">
+                    <label for="Reserva">Data da Reserva:</label>
+                    <input type="date" name="Reserva" id="Data-Reserva" required>
+                </div>
+
+                <div class="Form-Grid">
+                    <label for="Quantidade-Pessoas">Quantidade de Pessoas:</label>
+                    <input type="number" name="Quantidade" id="Quantidade-Pessoas" min="1" max="20" required>
+                </div>
+
+                <div class="Form-Grid">
+                    <label for="Telefone">Telefone:</label>
+                    <input type="tel" name="Telefone" id="Telefone" placeholder="(43) 99999-9999" required>
+                </div>
+
+              <div class="BT">
+                    <label for="Mensagem-Observacao">Observações:</label>
+                    <input type="text" name="Mensagem-Observacao" id="Mensagem-Observacao" placeholder="Observações">
+                </div> 
+<div class="BT">
+                <button type="submit">Confirmar Reserva</button>
+</div>
+            </fieldset>
+
+        </form>
+    </main>
+
+
+    <footer>
+        <p>© 2026 DevCoffee - Aberto todos os dias das 8h às 20h</p>
+    </footer>
+
+</body>
+
+</html>

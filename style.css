@@ -1,0 +1,118 @@
+body {
+    background-color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: rgb(206, 150, 150);
+}
+
+header {
+    background-color: rgb(61, 36, 16);
+    text-align: center;
+    padding: 20px;
+}
+
+header li {
+    list-style: none;
+    display: inline-block;
+    padding: 5px;
+
+}
+
+
+a {
+    color: #ec0808;
+}
+
+a:hover {
+    color: #ffffff;
+    cursor: crosshair;
+}
+
+;
+
+
+h1 {
+    color: rgb(255, 255, 255);
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #ffffff;
+    border-bottom: 2px solid #b7d21e;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.lista-cafes {
+    border-left: 5px solid #d2691e;
+    color: brown;
+    padding-left: 10px;
+    list-style: none;
+}
+
+.produto {
+    border: 1px solid #ec0808;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+img {
+
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+
+}
+
+footer {
+    background-color: rgb(12, 226, 12);
+    text-align: center;
+    padding: 30px;
+    color: rgb(255, 255, 255);
+
+}
+
+input {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 4px;
+
+}
+
+input:focus {
+    outline: none;
+    border-color: #d2691e;
+}
+
+textarea {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+.Form-Grid {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    
+}
+
+
+
+@media (max-width: 768px) {
+
+.Form-Grid {
+
+     display: grid;
+    grid-template-columns: 1fr;
+    gap: 1px;
+    padding-bottom: 10px;
+    
+}
+
+}
