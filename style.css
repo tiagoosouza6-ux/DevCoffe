@@ -1,12 +1,12 @@
 body {
-    background-color: rgb(0, 0, 0);
+    background-color: #ddc99f;
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
-    color: rgb(206, 150, 150);
+    color: rgb(160, 136, 28);
 }
 
 header {
-    background-color: rgb(61, 36, 16);
+    background-color: rgb(121, 61, 12);
     text-align: center;
     padding: 20px;
 }
@@ -18,9 +18,13 @@ header li {
 
 }
 
+main li {
+  color: rgb(100, 51, 10);  
+}
+
 
 a {
-    color: #ec0808;
+    color: #ddc99f;
 }
 
 a:hover {
@@ -28,17 +32,17 @@ a:hover {
     cursor: crosshair;
 }
 
-;
+
 
 
 h1 {
-    color: rgb(255, 255, 255);
+    color: #ddc99f;
     margin-bottom: 15px;
 }
 
 h2 {
-    color: #ffffff;
-    border-bottom: 2px solid #b7d21e;
+    color: rgb(121, 61, 12);
+    border-bottom: 2px solid rgb(100, 51, 10);
 }
 
 main {
@@ -49,15 +53,16 @@ main {
 
 .lista-cafes {
     border-left: 5px solid #d2691e;
-    color: brown;
+    color: rgb(100, 51, 10);
     padding-left: 10px;
     list-style: none;
 }
 
 .produto {
-    border: 1px solid #ec0808;
+    border: 1px solid rgb(100, 51, 10);
     padding: 15px;
     margin-bottom: 20px;
+    color: rgb(121, 61, 12) ;
 }
 
 img {
@@ -68,16 +73,36 @@ img {
 
 }
 
+.imgbox {
+    border: 1px solid rgb(100, 51, 10);
+    padding: 15px;
+    margin-bottom: 20px;
+    color: rgb(121, 61, 12) ;
+
+}
+
+legend {
+    color: rgb(121, 61, 12);
+   
+}
+
 footer {
-    background-color: rgb(12, 226, 12);
+    background-color: rgb(121, 61, 12);
     text-align: center;
     padding: 30px;
     color: rgb(255, 255, 255);
 
 }
 
+footer p {
+
+   color: #ddc99f;  
+}
+
+
+
 input {
-    border: 1px solid #ccc;
+    border: 1px solid rgb(100, 51, 10);;
     border-radius: 4px;
     padding: 4px;
 
@@ -89,9 +114,14 @@ input:focus {
 }
 
 textarea {
-    border: 1px solid #ccc;
+    border: 1px solid rgb(121, 61, 12);
     border-radius: 4px;
     padding: 4px;
+}
+
+p{
+    color: rgb(100, 51, 10)
+
 }
 
 .Form-Grid {
@@ -99,7 +129,16 @@ textarea {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
-    
+    color: rgb(121, 61, 12);
+       
+}
+
+.BT {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1px;
+    padding-bottom: 10px;
+    color: rgb(121, 61, 12)
 }
 
 
@@ -114,5 +153,7 @@ textarea {
     padding-bottom: 10px;
     
 }
+
+
 
 }
